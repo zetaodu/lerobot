@@ -1,0 +1,11 @@
+{
+  "pi05": {
+    "human_to_robot_avg_dist": 0.020872924639227516,
+    "robot_to_human_avg_dist": 0.010835756145301093,
+    "center_l2_distance": 13.776768684387207,
+    "center_cosine_similarity": 0.9651840925216675,
+    "average_overlap_ratio": 0.5094280254515979,
+    "pairwise_cosine_distance": 0.04757177881031745,
+    "variance_ratio": 0.6365203261375427
+  }
+}

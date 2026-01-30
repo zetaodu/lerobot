@@ -1,0 +1,16 @@
+{
+  "smolvla_pretrained": {
+    "human_to_robot_avg_dist": 0.020761033507918032,
+    "robot_to_human_avg_dist": 0.023649782958475536,
+    "center_l2_distance": 4.4061970710754395,
+    "center_cosine_similarity": 0.9856184720993042,
+    "pairwise_cosine_distance": 0.0389990437783944
+  },
+  "smolvla_trained": {
+    "human_to_robot_avg_dist": 0.02125570368693689,
+    "robot_to_human_avg_dist": 0.02356990562044736,
+    "center_l2_distance": 4.355178356170654,
+    "center_cosine_similarity": 0.9859424233436584,
+    "pairwise_cosine_distance": 0.03879356704637956
+  }
+}

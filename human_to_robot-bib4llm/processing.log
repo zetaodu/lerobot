@@ -1,0 +1,8 @@
+2026-01-27 22:07:46,220 - DEBUG - bib4llm.cli - Running command: /media/duzt/88B8CD0A191F3702/miniforge3/bin/bib4llm convert human_to_robot.pdf
+2026-01-27 22:07:46,234 - INFO - bib4llm.process_bibliography - Initialized BibliographyProcessor for /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot.pdf
+2026-01-27 22:07:46,234 - INFO - bib4llm.process_bibliography - Output directory: /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot-bib4llm
+2026-01-27 22:07:46,234 - DEBUG - bib4llm.process_bibliography - Database initialized successfully
+2026-01-27 22:07:46,235 - INFO - bib4llm.process_bibliography - Processing PDF: /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot.pdf with key: human_to_robot
+2026-01-27 22:07:46,241 - DEBUG - bib4llm.process_bibliography - Created symbolic link for processing: /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot-bib4llm/human_to_robot/human_to_robot.pdf -> /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot.pdf
+2026-01-27 22:07:48,029 - INFO - bib4llm.process_bibliography - Successfully processed PDF: /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot.pdf
+2026-01-27 22:07:48,030 - INFO - bib4llm.process_bibliography - Successfully processed PDF: /media/duzt/88B8CD0A191F3702/ubuntu22/lerobot_hf/lerobot/human_to_robot.pdf

@@ -1,0 +1,18 @@
+# Large files and directories
+*.safetensors
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.parquet
+*.mp4
+*.avi
+*.mov
+*.webm
+egomimic/
+lerobot_datasets/
+human_robot_alignment_analysis/*.npz
+human_robot_alignment_analysis/*.png
+outputs/

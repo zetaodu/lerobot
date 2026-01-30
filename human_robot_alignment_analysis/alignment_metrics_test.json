@@ -1,0 +1,11 @@
+{
+  "smolvla": {
+    "human_to_robot_avg_dist": 0.019256064371457236,
+    "robot_to_human_avg_dist": 0.014020940507715704,
+    "center_l2_distance": 3.621969223022461,
+    "center_cosine_similarity": 0.9904016852378845,
+    "average_overlap_ratio": 0.6744967103004456,
+    "pairwise_cosine_distance": 0.02597536628878486,
+    "variance_ratio": 0.536003053188324
+  }
+}
